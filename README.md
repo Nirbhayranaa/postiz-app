@@ -1,3 +1,7 @@
+# ViceGrid and What’s Next publishing
+
+This fork uses Postiz to publish prepared videos from both brands’ queues. See the [channel setup and publishing commands](tools/vicegrid/README.md).
+
 <p align="center">
   <a href="https://postiz.com/" target="_blank">
   <picture>
